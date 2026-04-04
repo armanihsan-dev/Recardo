@@ -53,7 +53,7 @@ const Page = () => {
             </article>
             <div>
               <h2>Sabaoon Munnu</h2>
-              <p>Software enginner - upwork</p>
+              <p>FrontEnd Developer</p>
             </div>
           </section>
         </div>
