@@ -7,7 +7,7 @@
 
 ## 🤖 Introduction
 
-Recardoo is a full-stack screen recording and video sharing platform built with Next.js. It supports user authentication, screen recording, video upload, private/public sharing, AI-generated transcripts, and metadata display for easy discovery.
+Recardoo is a full-stack screen recording and video sharing platform built with Next.js. It supports user authentication, screen recording, video upload, private/public sharing, and metadata display for easy discovery.
 
 > 💬 If you need help, check the project docs or contact the community for support.
 
